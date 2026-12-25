@@ -5,7 +5,7 @@
 # and lets Dependabot propose updates. The golang image sets
 # GOTOOLCHAIN=local, so the toolchain line in go.mod does not apply here:
 # this tag is what compiles the binary, and should match it.
-FROM golang:1.26.11-alpine@sha256:ae52b5bc6ed045a9ed26ab03dc19327a802a9cc9aa8b27ed57f5c6b60579b0bb AS build
+FROM golang:1.26.12-alpine@sha256:4d2cf55d41880773be5cf6ad35fbdd53d3555d44e476a7892594482eac973bbe AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
